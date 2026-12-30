@@ -16,8 +16,8 @@ Site vitrine et boutique multi-pages responsive conçu avec **HTML5**, **CSS3** 
 ## Aperçu local
 
 ```bash
-git clone https://github.com/mbackeabdoul/Tache-7-Bootstrap-.git
-cd Tache-7-Bootstrap-
+git clone https://github.com/mbackeabdoul/fresh-coffee-shop.git
+cd fresh-coffee-shop
 # Ouvrir index.html dans votre navigateur
 ```
 
